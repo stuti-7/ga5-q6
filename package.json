@@ -1,0 +1,15 @@
+{
+  "name": "q6-mcp-server",
+  "version": "1.0.0",
+  "description": "Minimal MCP server over Streamable HTTP exposing a single solve_challenge tool.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  }
+}
